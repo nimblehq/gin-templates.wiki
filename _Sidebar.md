@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [[Home]]
+* [[Migration issues]]
 
 ## Architecture
 * [[Directories]]
