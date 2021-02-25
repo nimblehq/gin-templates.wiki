@@ -53,5 +53,5 @@
 - `helpers`: Application helper functions. Most of them are reusable generic functions.
 - `tests`: Test helper functions.
   - `factories/`: Data that need to seed to the database before running the test cases (ex. user information).
-  - `fixtures/`: Test fixtures (ex. VCR or uploaded files).
-  - `test.go`: Test initializer function. This file is using bootstrap to ensure test and development environments are the same.
+  - `fixtures/`: Testรืเ fixtures (ex. VCR or uploaded files).
+  - `test.go`: Test initializer functionห. This file is using bootstrap to ensure test and development environments are the same.
