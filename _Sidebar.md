@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [[Home]]
+* [[Command]]
 * [[Migration issues using Goose]]
 
 ## Architecture
