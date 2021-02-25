@@ -1,4 +1,4 @@
-## ISSUE
+## Issue
 
 Regarding [migration RFC](https://github.com/nimblehq/gin-templates/issues/22), Gin-templates is using [goose](https://github.com/pressly/goose) as a database migration tool. However, goose doesn't support migrate the older migration files.
 
@@ -11,6 +11,6 @@ For example
 
 From above scenario, you can see that the `migration_b.sql` is ignored because goose doesn't support migrate the older migration.
 
-## SUGGESTION
+## Suggestion
 
 Current suggestion is make sure if your migration is in order with the destination branch. This validation will be added in the next release (for more information https://github.com/nimblehq/gin-templates/issues/29)
