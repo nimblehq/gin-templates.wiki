@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [[Home]]
-* [[Migration issues]]
+* [[Migration issues using Goose]]
 
 ## Architecture
 * [[Directories]]
