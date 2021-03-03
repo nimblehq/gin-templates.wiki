@@ -1,6 +1,6 @@
 ## Background
 
-This project is using [Cookiecutter](https://github.com/cookiecutter/cookiecutter) to generate the project from the template on the `main` branch by default. However, the project can be also generated from another branch.
+The template uses [Cookiecutter](https://github.com/cookiecutter/cookiecutter) to generate a new application project. By default, the `main` branch is used. However, a different branch, just as `develop` can be used.
 
 ## Usage
 
