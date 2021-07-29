@@ -9,9 +9,3 @@ Create a project using the template on a specific branch.
 ```
 nimble-gin -b {branch_name} create
 ```
-
-Run test using the template on a specific branch.
-
-```
-BRANCH={branch_name} make test
-```
